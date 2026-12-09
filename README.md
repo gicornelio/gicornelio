@@ -6,4 +6,4 @@ Marketing Technology Manager based in Brazil. I build the data layer that market
 - 🗄️ Data: SQL, Snowflake, BigQuery, dbt, Hex · Python for data prep and automation
 - 🤖 Now: applying LLMs and agents to marketing measurement → **[martech-ai-portfolio](https://github.com/gicornelio/martech-ai-portfolio)**
 
-🌎 English · Português · [LinkedIn](https://www.linkedin.com/in/giovanna-cornelio-cantinho-de-oliveira/)
+🌎 English · Portuguese · [LinkedIn](https://www.linkedin.com/in/giovanna-cornelio-cantinho-de-oliveira/)
